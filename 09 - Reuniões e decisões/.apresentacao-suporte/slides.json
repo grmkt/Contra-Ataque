@@ -1,0 +1,5401 @@
+[
+  {
+    "title": "Contra-Ataque",
+    "source": "Briefing: capa, §§1–2; Plano: capa e §11",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "PROJETO PESSOAL E MINISTERIAL DE ANDERSON GANDRA",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Contra-Ataque",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "01",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Planejamento do ciclo",
+        "x": 44,
+        "y": 161.0,
+        "w": 820,
+        "size": 32,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "dezembro de 2026 a novembro de 2027",
+        "x": 44,
+        "y": 201.96,
+        "w": 820,
+        "size": 32,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Reunião inicial • briefing e plano anual",
+        "x": 44,
+        "y": 278.0,
+        "w": 800,
+        "size": 22,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Anderson Gandra | Direção ministerial",
+        "x": 44,
+        "y": 340.0,
+        "w": 780,
+        "size": 17,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Yvens Arruda | Estratégia, marketing e tecnologia",
+        "x": 44,
+        "y": 361.76,
+        "w": 780,
+        "size": 17,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Marco Antonio | Identidade visual e design",
+        "x": 44,
+        "y": 383.52,
+        "w": 780,
+        "size": 17,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 450,
+        "w": 876,
+        "h": 35,
+        "c": "E8E9E3"
+      },
+      {
+        "kind": "text",
+        "t": "Versão 1 • 27/11/2026 • Identidade visual provisória; não representa a marca oficial.",
+        "x": 55,
+        "y": 458.0,
+        "w": 850,
+        "size": 13,
+        "font": "Sans",
+        "c": "242625"
+      }
+    ],
+    "notes": [
+      "Fontes: Briefing: capa, §§1–2; Plano: capa e §11",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Servir pessoas. Ampliar o acesso.",
+    "source": "Briefing §§1–2; Plano §1",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "01 / PROPÓSITO",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Servir pessoas. Ampliar o acesso.",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Uma jornada cristã de renovação da mente e desenvolvimento integral.",
+        "x": 42,
+        "y": 104.0,
+        "w": 875,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "02",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 150,
+        "w": 278,
+        "h": 245,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Origem",
+        "x": 60,
+        "y": 167.0,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Visão ministerial de",
+        "x": 60,
+        "y": 202.0,
+        "w": 242,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Anderson: refletir sobre",
+        "x": 60,
+        "y": 227.6,
+        "w": 242,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "crenças e padrões à luz",
+        "x": 60,
+        "y": 253.2,
+        "w": 242,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "da verdade bíblica.",
+        "x": 60,
+        "y": 278.8,
+        "w": 242,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 341,
+        "y": 150,
+        "w": 278,
+        "h": 245,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Caminho",
+        "x": 359,
+        "y": 167.0,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Conteúdos, encontros e",
+        "x": 359,
+        "y": 202.0,
+        "w": 242,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "comunidade para",
+        "x": 359,
+        "y": 227.6,
+        "w": 242,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "aprendizado,",
+        "x": 359,
+        "y": 253.2,
+        "w": 242,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "comunhão e aplicação",
+        "x": 359,
+        "y": 278.8,
+        "w": 242,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "cotidiana.",
+        "x": 359,
+        "y": 304.4,
+        "w": 242,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 640,
+        "y": 150,
+        "w": 278,
+        "h": 245,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Continuidade",
+        "x": 658,
+        "y": 167.0,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Sustentabilidade",
+        "x": 658,
+        "y": 202.0,
+        "w": 242,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "financeira a serviço do",
+        "x": 658,
+        "y": 227.6,
+        "w": 242,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "propósito, com",
+        "x": 658,
+        "y": 253.2,
+        "w": 242,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "despesas transparentes",
+        "x": 658,
+        "y": 278.8,
+        "w": 242,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "e acesso acessível.",
+        "x": 658,
+        "y": 304.4,
+        "w": 242,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 450,
+        "w": 876,
+        "h": 35,
+        "c": "E8E9E3"
+      },
+      {
+        "kind": "text",
+        "t": "A metodologia, sua fundamentação bíblica e suas práticas serão validadas por Anderson.",
+        "x": 55,
+        "y": 458.0,
+        "w": 850,
+        "size": 13,
+        "font": "Sans",
+        "c": "242625"
+      }
+    ],
+    "notes": [
+      "Fontes: Briefing §§1–2; Plano §1",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Fundamentos da marca",
+    "source": "Briefing §2",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "02 / DIREÇÃO PROPOSTA",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Fundamentos da marca",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "03",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 139,
+        "w": 427,
+        "h": 130,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Missão",
+        "x": 60,
+        "y": 156.0,
+        "w": 391,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Tornar a metodologia acessível por",
+        "x": 60,
+        "y": 191.0,
+        "w": 391,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "conteúdos, encontros, materiais e",
+        "x": 60,
+        "y": 214.04,
+        "w": 391,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "experiências de aprendizado.",
+        "x": 60,
+        "y": 237.07999999999998,
+        "w": 391,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 490,
+        "y": 139,
+        "w": 428,
+        "h": 130,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Visão",
+        "x": 508,
+        "y": 156.0,
+        "w": 392,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Consolidar uma comunidade cristã ativa,",
+        "x": 508,
+        "y": 191.0,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "acolhedora, organizada e sustentável.",
+        "x": 508,
+        "y": 214.04,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "VALORES",
+        "x": 42,
+        "y": 298.0,
+        "w": 430,
+        "size": 12,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Fé • verdade • serviço • responsabilidade",
+        "x": 42,
+        "y": 323.0,
+        "w": 860,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Acolhimento • integridade • respeito • crescimento",
+        "x": 42,
+        "y": 347.32,
+        "w": 860,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "POSICIONAMENTO E TOM",
+        "x": 42,
+        "y": 392.0,
+        "w": 800,
+        "size": 12,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Jornada cristã de renovação da mente e desenvolvimento integral.",
+        "x": 42,
+        "y": 417.0,
+        "w": 876,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Acolhedor, direto, cristocêntrico, didático, acessível e esperançoso.",
+        "x": 42,
+        "y": 440.04,
+        "w": 876,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      }
+    ],
+    "notes": [
+      "Fontes: Briefing §2",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Mensagem e cuidado na comunicação",
+    "source": "Briefing §2: mensagem central e diretrizes",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "03 / MENSAGEM CENTRAL PROPOSTA",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Mensagem e cuidado na comunicação",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "04",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 143,
+        "w": 876,
+        "h": 125,
+        "c": "E8E9E3"
+      },
+      {
+        "kind": "text",
+        "t": "“A renovação da mente começa quando identificamos as crenças",
+        "x": 62,
+        "y": 164.0,
+        "w": 832,
+        "size": 24,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "que nos limitam e as confrontamos com a verdade da Palavra de",
+        "x": 62,
+        "y": 194.72,
+        "w": 832,
+        "size": 24,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Deus.”",
+        "x": 62,
+        "y": 225.44,
+        "w": 832,
+        "size": 24,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 292,
+        "w": 427,
+        "h": 166,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Comunicar com cuidado",
+        "x": 60,
+        "y": 309.0,
+        "w": 391,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Linguagem simples e respeitosa.",
+        "x": 60,
+        "y": 344.0,
+        "w": 391,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Referências bíblicas validadas.",
+        "x": 60,
+        "y": 367.04,
+        "w": 391,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Testemunhos somente com autorização.",
+        "x": 60,
+        "y": 390.08,
+        "w": 391,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 490,
+        "y": 292,
+        "w": 428,
+        "h": 166,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Preservar o acolhimento",
+        "x": 508,
+        "y": 309.0,
+        "w": 392,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Sem promessas de cura ou resultados",
+        "x": 508,
+        "y": 344.0,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "garantidos. Sem medo, culpa ou pressão",
+        "x": 508,
+        "y": 367.04,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "financeira. Apoio humano quando",
+        "x": 508,
+        "y": 390.08,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "necessário.",
+        "x": 508,
+        "y": 413.12,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      }
+    ],
+    "notes": [
+      "Fontes: Briefing §2: mensagem central e diretrizes",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "A frase em destaque é trecho literal da mensagem central proposta no briefing; não é slogan oficial.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Público: hipóteses a validar",
+    "source": "Briefing §3",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "04 / ESCUTA E COMUNIDADE",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Público: hipóteses a validar",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Adultos interessados em conteúdos cristãos, crescimento pessoal e participação comunitária.",
+        "x": 42,
+        "y": 104.0,
+        "w": 875,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "05",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 146,
+        "w": 428,
+        "h": 122,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Aprofundamento cristão",
+        "x": 60,
+        "y": 163.0,
+        "w": 392,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Identidade, fé e aplicação cotidiana da",
+        "x": 60,
+        "y": 198.0,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Bíblia.",
+        "x": 60,
+        "y": 221.04,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 490,
+        "y": 146,
+        "w": 428,
+        "h": 122,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Desenvolvimento pessoal",
+        "x": 508,
+        "y": 163.0,
+        "w": 392,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Hábitos, pensamentos, escolhas e",
+        "x": 508,
+        "y": 198.0,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "propósito.",
+        "x": 508,
+        "y": 221.04,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 285,
+        "w": 428,
+        "h": 122,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Família e relacionamentos",
+        "x": 60,
+        "y": 302.0,
+        "w": 392,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Comunicação, perdão e responsabilidade.",
+        "x": 60,
+        "y": 337.0,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 490,
+        "y": 285,
+        "w": 428,
+        "h": 122,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Continuidade",
+        "x": 508,
+        "y": 302.0,
+        "w": 392,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Rotina de aprendizado e convivência.",
+        "x": 508,
+        "y": 337.0,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 450,
+        "w": 876,
+        "h": 35,
+        "c": "E8E9E3"
+      },
+      {
+        "kind": "text",
+        "t": "Validar no primeiro trimestre; idade, renda, localização e mercado ainda não estão definidos.",
+        "x": 55,
+        "y": 458.0,
+        "w": 850,
+        "size": 13,
+        "font": "Sans",
+        "c": "242625"
+      }
+    ],
+    "notes": [
+      "Fontes: Briefing §3",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Seis eixos para organizar o conteúdo",
+    "source": "Briefing §4",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "05 / ARQUITETURA EDITORIAL INICIAL",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Seis eixos para organizar o conteúdo",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Organização editorial proposta; não são etapas oficiais da metodologia.",
+        "x": 42,
+        "y": 104.0,
+        "w": 875,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "06",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 144,
+        "w": 278,
+        "h": 148,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Identidade",
+        "x": 60,
+        "y": 161.0,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Identidade em Cristo,",
+        "x": 60,
+        "y": 196.0,
+        "w": 242,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "propósito e pertencimento.",
+        "x": 60,
+        "y": 217.76,
+        "w": 242,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 341,
+        "y": 144,
+        "w": 278,
+        "h": 148,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Renovação da mente",
+        "x": 359,
+        "y": 161.0,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Crenças, pensamentos e",
+        "x": 359,
+        "y": 196.0,
+        "w": 242,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "reflexão bíblica.",
+        "x": 359,
+        "y": 217.76,
+        "w": 242,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 640,
+        "y": 144,
+        "w": 278,
+        "h": 148,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Vida espiritual",
+        "x": 658,
+        "y": 161.0,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Fé, oração, Palavra e",
+        "x": 658,
+        "y": 196.0,
+        "w": 242,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "disciplina espiritual.",
+        "x": 658,
+        "y": 217.76,
+        "w": 242,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 301,
+        "w": 278,
+        "h": 148,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Vida emocional",
+        "x": 60,
+        "y": 318.0,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Autoconhecimento, perdão",
+        "x": 60,
+        "y": 353.0,
+        "w": 242,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "e responsabilidade.",
+        "x": 60,
+        "y": 374.76,
+        "w": 242,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 341,
+        "y": 301,
+        "w": 278,
+        "h": 148,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Família e",
+        "x": 359,
+        "y": 318.0,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "relacionamentos",
+        "x": 359,
+        "y": 341.04,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Comunicação, convivência,",
+        "x": 359,
+        "y": 372.08,
+        "w": 242,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "casamento e limites.",
+        "x": 359,
+        "y": 393.84,
+        "w": 242,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 640,
+        "y": 301,
+        "w": 278,
+        "h": 148,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Desenvolvimento",
+        "x": 658,
+        "y": 318.0,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "pessoal",
+        "x": 658,
+        "y": 341.04,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Hábitos, decisões e",
+        "x": 658,
+        "y": 372.08,
+        "w": 242,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "maturidade.",
+        "x": 658,
+        "y": 393.84,
+        "w": 242,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      }
+    ],
+    "notes": [
+      "Fontes: Briefing §4",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Ecossistema e marcos previstos",
+    "source": "Briefing §5; Plano §§2–3 e 5",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "06 / PRODUTOS E EXPERIÊNCIAS",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Ecossistema e marcos previstos",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Datas e formatos sujeitos à aprovação; preços ainda não definidos.",
+        "x": 42,
+        "y": 104.0,
+        "w": 875,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "07",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "BASE CONTÍNUA",
+        "x": 42,
+        "y": 143.0,
+        "w": 850,
+        "size": 12,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Redes sociais + podcast → comunidade WhatsApp + lives semanais",
+        "x": 42,
+        "y": 169.0,
+        "w": 870,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 245,
+        "w": 876,
+        "h": 3,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 239,
+        "w": 13,
+        "h": 13,
+        "c": "555D55"
+      },
+      {
+        "kind": "text",
+        "t": "MAI/27",
+        "x": 42,
+        "y": 215.0,
+        "w": 166,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Livro principal",
+        "x": 42,
+        "y": 272.0,
+        "w": 166,
+        "size": 20,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Material de",
+        "x": 42,
+        "y": 314.0,
+        "w": 158,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "referência",
+        "x": 42,
+        "y": 335.76,
+        "w": 158,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 220,
+        "y": 239,
+        "w": 13,
+        "h": 13,
+        "c": "555D55"
+      },
+      {
+        "kind": "text",
+        "t": "JUN/27",
+        "x": 220,
+        "y": 215.0,
+        "w": 166,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "1º evento",
+        "x": 220,
+        "y": 272.0,
+        "w": 166,
+        "size": 20,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Experiência",
+        "x": 220,
+        "y": 314.0,
+        "w": 158,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "coletiva",
+        "x": 220,
+        "y": 335.76,
+        "w": 158,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 398,
+        "y": 239,
+        "w": 13,
+        "h": 13,
+        "c": "555D55"
+      },
+      {
+        "kind": "text",
+        "t": "JUL/27",
+        "x": 398,
+        "y": 215.0,
+        "w": 166,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Imersão",
+        "x": 398,
+        "y": 272.0,
+        "w": 166,
+        "size": 20,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Mínimo de 12",
+        "x": 398,
+        "y": 314.0,
+        "w": 158,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "meses",
+        "x": 398,
+        "y": 335.76,
+        "w": 158,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 576,
+        "y": 239,
+        "w": 13,
+        "h": 13,
+        "c": "555D55"
+      },
+      {
+        "kind": "text",
+        "t": "SET/27",
+        "x": 576,
+        "y": 215.0,
+        "w": 166,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Devocional",
+        "x": 576,
+        "y": 272.0,
+        "w": 166,
+        "size": 20,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Aplicação",
+        "x": 576,
+        "y": 314.0,
+        "w": 158,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "recorrente",
+        "x": 576,
+        "y": 335.76,
+        "w": 158,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 754,
+        "y": 239,
+        "w": 13,
+        "h": 13,
+        "c": "555D55"
+      },
+      {
+        "kind": "text",
+        "t": "OUT/27",
+        "x": 754,
+        "y": 215.0,
+        "w": 166,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "2º evento",
+        "x": 754,
+        "y": 272.0,
+        "w": 166,
+        "size": 20,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Experiência",
+        "x": 754,
+        "y": 314.0,
+        "w": 158,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "coletiva",
+        "x": 754,
+        "y": 335.76,
+        "w": 158,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 450,
+        "w": 876,
+        "h": 35,
+        "c": "E8E9E3"
+      },
+      {
+        "kind": "text",
+        "t": "Conteúdos, lives e comunidade gratuitos. Imersão de jul/27 requer continuidade até jun/28 ou além.",
+        "x": 55,
+        "y": 458.0,
+        "w": 850,
+        "size": 13,
+        "font": "Sans",
+        "c": "242625"
+      }
+    ],
+    "notes": [
+      "Fontes: Briefing §5; Plano §§2–3 e 5",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Uma jornada de relacionamento",
+    "source": "Briefing §6; Plano §1 e §9",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "07 / DA DESCOBERTA AO ACOMPANHAMENTO",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Uma jornada de relacionamento",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "08",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 157,
+        "w": 210,
+        "h": 226,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Atração",
+        "x": 60,
+        "y": 174.0,
+        "w": 174,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Conteúdo, redes",
+        "x": 60,
+        "y": 209.0,
+        "w": 174,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "e podcast",
+        "x": 60,
+        "y": 234.6,
+        "w": 174,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Alcance • leads",
+        "x": 60,
+        "y": 335.0,
+        "w": 175,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "→",
+        "x": 249,
+        "y": 250.0,
+        "w": 25,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 264,
+        "y": 157,
+        "w": 210,
+        "h": 226,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Engajamento",
+        "x": 282,
+        "y": 174.0,
+        "w": 174,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Comunidade e",
+        "x": 282,
+        "y": 209.0,
+        "w": 174,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "lives",
+        "x": 282,
+        "y": 234.6,
+        "w": 174,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Adesão • presença",
+        "x": 282,
+        "y": 335.0,
+        "w": 175,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "→",
+        "x": 471,
+        "y": 250.0,
+        "w": 25,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 486,
+        "y": 157,
+        "w": 210,
+        "h": 226,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Conversão",
+        "x": 504,
+        "y": 174.0,
+        "w": 174,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Livros, eventos e",
+        "x": 504,
+        "y": 209.0,
+        "w": 174,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "imersão",
+        "x": 504,
+        "y": 234.6,
+        "w": 174,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Inscrições • matrículas",
+        "x": 504,
+        "y": 335.0,
+        "w": 175,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "→",
+        "x": 693,
+        "y": 250.0,
+        "w": 25,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 708,
+        "y": 157,
+        "w": 210,
+        "h": 226,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Retenção",
+        "x": 726,
+        "y": 174.0,
+        "w": 174,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Aulas, materiais",
+        "x": 726,
+        "y": 209.0,
+        "w": 174,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "e suporte",
+        "x": 726,
+        "y": 234.6,
+        "w": 174,
+        "size": 20,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Permanência •",
+        "x": 726,
+        "y": 335.0,
+        "w": 175,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "satisfação",
+        "x": 726,
+        "y": 352.92,
+        "w": 175,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 450,
+        "w": 876,
+        "h": 35,
+        "c": "E8E9E3"
+      },
+      {
+        "kind": "text",
+        "t": "Participação voluntária, chamadas coerentes e condições de acesso definidas por Anderson.",
+        "x": 55,
+        "y": 458.0,
+        "w": 850,
+        "size": 13,
+        "font": "Sans",
+        "c": "242625"
+      }
+    ],
+    "notes": [
+      "Fontes: Briefing §6; Plano §1 e §9",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Metas anuais são hipóteses",
+    "source": "Briefing §9; Plano §§2 e 5",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "08 / REFERÊNCIAS PARA ACOMPANHAMENTO",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Metas anuais são hipóteses",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Propostas para aprovação • aquisição orgânica, indicações e anúncios compõem a meta de leads.",
+        "x": 42,
+        "y": 104.0,
+        "w": 875,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "09",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 155,
+        "w": 164,
+        "h": 139,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "2.400",
+        "x": 57,
+        "y": 177.0,
+        "w": 140,
+        "size": 34,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "leads únicos",
+        "x": 57,
+        "y": 238.0,
+        "w": 140,
+        "size": 15,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 220,
+        "y": 155,
+        "w": 164,
+        "h": 139,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "1.000",
+        "x": 235,
+        "y": 177.0,
+        "w": 140,
+        "size": 34,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "novas adesões",
+        "x": 235,
+        "y": 238.0,
+        "w": 140,
+        "size": 15,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 398,
+        "y": 155,
+        "w": 164,
+        "h": 139,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "276",
+        "x": 413,
+        "y": 177.0,
+        "w": 140,
+        "size": 34,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "peças-base",
+        "x": 413,
+        "y": 238.0,
+        "w": 140,
+        "size": 15,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 576,
+        "y": 155,
+        "w": 164,
+        "h": 139,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "50",
+        "x": 591,
+        "y": 177.0,
+        "w": 140,
+        "size": 34,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "lives",
+        "x": 591,
+        "y": 238.0,
+        "w": 140,
+        "size": 15,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 754,
+        "y": 155,
+        "w": 164,
+        "h": 139,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "46",
+        "x": 769,
+        "y": 177.0,
+        "w": 140,
+        "size": 34,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "podcasts",
+        "x": 769,
+        "y": 238.0,
+        "w": 140,
+        "size": 15,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "2 eventos • 200 livros principais • 100 devocionais",
+        "x": 42,
+        "y": 324.0,
+        "w": 876,
+        "size": 21,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "1 turma de imersão • 30 matrículas",
+        "x": 42,
+        "y": 350.88,
+        "w": 876,
+        "size": 21,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Livros e devocionais: vendidos ou distribuídos.",
+        "x": 42,
+        "y": 397.0,
+        "w": 876,
+        "size": 16,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Participação ≥ 80% • retenção ≥ 90% • satisfação ≥ 90%.",
+        "x": 42,
+        "y": 417.48,
+        "w": 876,
+        "size": 16,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 455,
+        "w": 876,
+        "h": 35,
+        "c": "E8E9E3"
+      },
+      {
+        "kind": "text",
+        "t": "Medir a base em dezembro; revisar metas em fevereiro, maio, agosto e novembro.",
+        "x": 55,
+        "y": 463.0,
+        "w": 850,
+        "size": 13,
+        "font": "Sans",
+        "c": "242625"
+      }
+    ],
+    "notes": [
+      "Fontes: Briefing §9; Plano §§2 e 5",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Preparar, consolidar e lançar",
+    "source": "Plano §§2–3",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "09 / CALENDÁRIO • DEZ/26 A MAI/27",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Preparar, consolidar e lançar",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Prioridade de cada mês • calendário proposto para aprovação.",
+        "x": 42,
+        "y": 104.0,
+        "w": 875,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "10",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 144,
+        "w": 876,
+        "h": 49,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "DEZ/26",
+        "x": 55,
+        "y": 155.0,
+        "w": 100,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Implantação e preparação",
+        "x": 164,
+        "y": 149.0,
+        "w": 730,
+        "size": 19,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Inventário, GHL e jornada testada",
+        "x": 164,
+        "y": 174.0,
+        "w": 730,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "JAN/27",
+        "x": 55,
+        "y": 208.0,
+        "w": 100,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Lançamento do movimento",
+        "x": 164,
+        "y": 202.0,
+        "w": 730,
+        "size": 19,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Manifesto, podcast e grupo privado",
+        "x": 164,
+        "y": 227.0,
+        "w": 730,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 250,
+        "w": 876,
+        "h": 49,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "FEV/27",
+        "x": 55,
+        "y": 261.0,
+        "w": 100,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Consolidação da comunidade",
+        "x": 164,
+        "y": 255.0,
+        "w": 730,
+        "size": 19,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Desafios, enquetes e atendimento",
+        "x": 164,
+        "y": 280.0,
+        "w": 730,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "MAR/27",
+        "x": 55,
+        "y": 314.0,
+        "w": 100,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Crescimento e autoridade",
+        "x": 164,
+        "y": 308.0,
+        "w": 730,
+        "size": 19,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Cortes, indicações e manuscrito",
+        "x": 164,
+        "y": 333.0,
+        "w": 730,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 356,
+        "w": 876,
+        "h": 49,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "ABR/27",
+        "x": 55,
+        "y": 367.0,
+        "w": 100,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Pré-lançamento do livro",
+        "x": 164,
+        "y": 361.0,
+        "w": 730,
+        "size": 19,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Lista de espera, página e logística",
+        "x": 164,
+        "y": 386.0,
+        "w": 730,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "MAI/27",
+        "x": 55,
+        "y": 420.0,
+        "w": 100,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Lançamento do livro principal",
+        "x": 164,
+        "y": 414.0,
+        "w": 730,
+        "size": 19,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Lançamento, pós-venda e suporte",
+        "x": 164,
+        "y": 439.0,
+        "w": 730,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      }
+    ],
+    "notes": [
+      "Fontes: Plano §§2–3",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Acompanhar, aprender e continuar",
+    "source": "Plano §§2–3",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "09 / CALENDÁRIO • JUN/27 A NOV/27",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Acompanhar, aprender e continuar",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Prioridade de cada mês • calendário proposto para aprovação.",
+        "x": 42,
+        "y": 104.0,
+        "w": 875,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "11",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 144,
+        "w": 876,
+        "h": 49,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "JUN/27",
+        "x": 55,
+        "y": 155.0,
+        "w": 100,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Primeiro evento",
+        "x": 164,
+        "y": 149.0,
+        "w": 730,
+        "size": 19,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Inscrições, check-in e fornecedores",
+        "x": 164,
+        "y": 174.0,
+        "w": 730,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "JUL/27",
+        "x": 55,
+        "y": 208.0,
+        "w": 100,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Primeira turma da imersão",
+        "x": 164,
+        "y": 202.0,
+        "w": 730,
+        "size": 19,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Matrícula, acolhimento inicial e acessos",
+        "x": 164,
+        "y": 227.0,
+        "w": 730,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 250,
+        "w": 876,
+        "h": 49,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "AGO/27",
+        "x": 55,
+        "y": 261.0,
+        "w": 100,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Experiência dos alunos",
+        "x": 164,
+        "y": 255.0,
+        "w": 730,
+        "size": 19,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Acompanhar adesão e feedback",
+        "x": 164,
+        "y": 280.0,
+        "w": 730,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "SET/27",
+        "x": 55,
+        "y": 314.0,
+        "w": 100,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Devocional",
+        "x": 164,
+        "y": 308.0,
+        "w": 730,
+        "size": 19,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Lançamento e série temática",
+        "x": 164,
+        "y": 333.0,
+        "w": 730,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 356,
+        "w": 876,
+        "h": 49,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "OUT/27",
+        "x": 55,
+        "y": 367.0,
+        "w": 100,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Segundo evento",
+        "x": 164,
+        "y": 361.0,
+        "w": 730,
+        "size": 19,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Evento e interesse em futuras ações",
+        "x": 164,
+        "y": 386.0,
+        "w": 730,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "NOV/27",
+        "x": 55,
+        "y": 420.0,
+        "w": 100,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Consolidação e próximo ciclo",
+        "x": 164,
+        "y": 414.0,
+        "w": 730,
+        "size": 19,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Auditoria e continuidade até jun/28",
+        "x": 164,
+        "y": 439.0,
+        "w": 730,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      }
+    ],
+    "notes": [
+      "Fontes: Plano §§2–3",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Mídia: R$ 8.600 no ciclo",
+    "source": "Plano §4",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "10 / PROPOSTA PARA APROVAÇÃO",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Mídia: R$ 8.600 no ciclo",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Meta Ads como canal inicial; revisão semanal e aprovação mensal de verba.",
+        "x": 42,
+        "y": 104.0,
+        "w": 875,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "12",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 48,
+        "y": 313.3333333333333,
+        "w": 48,
+        "h": 23.666666666666664,
+        "c": "949B91"
+      },
+      {
+        "kind": "text",
+        "t": "200",
+        "x": 45,
+        "y": 288.3333333333333,
+        "w": 65,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "DEZ",
+        "x": 48,
+        "y": 350.0,
+        "w": 63,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 121,
+        "y": 277.8333333333333,
+        "w": 48,
+        "h": 59.16666666666667,
+        "c": "949B91"
+      },
+      {
+        "kind": "text",
+        "t": "500",
+        "x": 118,
+        "y": 252.83333333333331,
+        "w": 65,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "JAN",
+        "x": 121,
+        "y": 350.0,
+        "w": 63,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 194,
+        "y": 277.8333333333333,
+        "w": 48,
+        "h": 59.16666666666667,
+        "c": "949B91"
+      },
+      {
+        "kind": "text",
+        "t": "500",
+        "x": 191,
+        "y": 252.83333333333331,
+        "w": 65,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "FEV",
+        "x": 194,
+        "y": 350.0,
+        "w": 63,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 267,
+        "y": 266.0,
+        "w": 48,
+        "h": 71.0,
+        "c": "949B91"
+      },
+      {
+        "kind": "text",
+        "t": "600",
+        "x": 264,
+        "y": 241.0,
+        "w": 65,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "MAR",
+        "x": 267,
+        "y": 350.0,
+        "w": 63,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 340,
+        "y": 254.16666666666666,
+        "w": 48,
+        "h": 82.83333333333334,
+        "c": "949B91"
+      },
+      {
+        "kind": "text",
+        "t": "700",
+        "x": 337,
+        "y": 229.16666666666666,
+        "w": 65,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "ABR",
+        "x": 340,
+        "y": 350.0,
+        "w": 63,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 413,
+        "y": 218.66666666666666,
+        "w": 48,
+        "h": 118.33333333333334,
+        "c": "949B91"
+      },
+      {
+        "kind": "text",
+        "t": "1.000",
+        "x": 410,
+        "y": 193.66666666666666,
+        "w": 65,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "MAI",
+        "x": 413,
+        "y": 350.0,
+        "w": 63,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 486,
+        "y": 195.0,
+        "w": 48,
+        "h": 142.0,
+        "c": "555D55"
+      },
+      {
+        "kind": "text",
+        "t": "1.200",
+        "x": 483,
+        "y": 170.0,
+        "w": 65,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "JUN",
+        "x": 486,
+        "y": 350.0,
+        "w": 63,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 559,
+        "y": 218.66666666666666,
+        "w": 48,
+        "h": 118.33333333333334,
+        "c": "949B91"
+      },
+      {
+        "kind": "text",
+        "t": "1.000",
+        "x": 556,
+        "y": 193.66666666666666,
+        "w": 65,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "JUL",
+        "x": 559,
+        "y": 350.0,
+        "w": 63,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 632,
+        "y": 277.8333333333333,
+        "w": 48,
+        "h": 59.16666666666667,
+        "c": "949B91"
+      },
+      {
+        "kind": "text",
+        "t": "500",
+        "x": 629,
+        "y": 252.83333333333331,
+        "w": 65,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "AGO",
+        "x": 632,
+        "y": 350.0,
+        "w": 63,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 705,
+        "y": 254.16666666666666,
+        "w": 48,
+        "h": 82.83333333333334,
+        "c": "949B91"
+      },
+      {
+        "kind": "text",
+        "t": "700",
+        "x": 702,
+        "y": 229.16666666666666,
+        "w": 65,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "SET",
+        "x": 705,
+        "y": 350.0,
+        "w": 63,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 778,
+        "y": 195.0,
+        "w": 48,
+        "h": 142.0,
+        "c": "555D55"
+      },
+      {
+        "kind": "text",
+        "t": "1.200",
+        "x": 775,
+        "y": 170.0,
+        "w": 65,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "OUT",
+        "x": 778,
+        "y": 350.0,
+        "w": 63,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 851,
+        "y": 277.8333333333333,
+        "w": 48,
+        "h": 59.16666666666667,
+        "c": "949B91"
+      },
+      {
+        "kind": "text",
+        "t": "500",
+        "x": 848,
+        "y": 252.83333333333331,
+        "w": 65,
+        "size": 13,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "NOV",
+        "x": 851,
+        "y": 350.0,
+        "w": 63,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Aquisição",
+        "x": 42,
+        "y": 402.0,
+        "w": 210,
+        "size": 13,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "R$ 3.210",
+        "x": 42,
+        "y": 427.0,
+        "w": 210,
+        "size": 21,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Engajamento",
+        "x": 264,
+        "y": 402.0,
+        "w": 210,
+        "size": 13,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "R$ 1.460",
+        "x": 264,
+        "y": 427.0,
+        "w": 210,
+        "size": 21,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Remarketing",
+        "x": 486,
+        "y": 402.0,
+        "w": 210,
+        "size": 13,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "R$ 1.700",
+        "x": 486,
+        "y": 427.0,
+        "w": 210,
+        "size": 21,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Conversão",
+        "x": 708,
+        "y": 402.0,
+        "w": 210,
+        "size": 13,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "R$ 2.230",
+        "x": 708,
+        "y": 427.0,
+        "w": 210,
+        "size": 21,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Públicos amplos e temas contextuais; sem segmentação por crença ou vulnerabilidade.",
+        "x": 42,
+        "y": 472.0,
+        "w": 876,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      }
+    ],
+    "notes": [
+      "Fontes: Plano §4",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Operação: R$ 30.050 no cenário base",
+    "source": "Plano §8",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "11 / ORÇAMENTO PROPOSTO",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Operação: R$ 30.050 no cenário base",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Estimativa anual de desembolso; mídia já está incluída neste total.",
+        "x": 42,
+        "y": 104.0,
+        "w": 875,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "13",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 140,
+        "w": 876,
+        "h": 32,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Design — proposta original",
+        "x": 56,
+        "y": 145.0,
+        "w": 670,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "R$ 7.250",
+        "x": 759,
+        "y": 145.0,
+        "w": 150,
+        "size": 17,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Possível extensão de design",
+        "x": 56,
+        "y": 179.0,
+        "w": 670,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "R$ 3.900",
+        "x": 759,
+        "y": 179.0,
+        "w": 150,
+        "size": 17,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 208,
+        "w": 876,
+        "h": 32,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Mídia paga",
+        "x": 56,
+        "y": 213.0,
+        "w": 670,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "R$ 8.600",
+        "x": 759,
+        "y": 213.0,
+        "w": 150,
+        "size": 17,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Ferramentas, IA e automações",
+        "x": 56,
+        "y": 247.0,
+        "w": 670,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "R$ 2.400",
+        "x": 759,
+        "y": 247.0,
+        "w": 150,
+        "size": 17,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 276,
+        "w": 876,
+        "h": 32,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Infraestrutura de dois eventos",
+        "x": 56,
+        "y": 281.0,
+        "w": 670,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "R$ 4.000",
+        "x": 759,
+        "y": 281.0,
+        "w": 150,
+        "size": 17,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Brindes",
+        "x": 56,
+        "y": 315.0,
+        "w": 670,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "R$ 1.200",
+        "x": 759,
+        "y": 315.0,
+        "w": 150,
+        "size": 17,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 344,
+        "w": 876,
+        "h": 32,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Audiovisual complementar",
+        "x": 56,
+        "y": 349.0,
+        "w": 670,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "R$ 1.200",
+        "x": 759,
+        "y": 349.0,
+        "w": 150,
+        "size": 17,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Reserva para imprevistos",
+        "x": 56,
+        "y": 383.0,
+        "w": 670,
+        "size": 17,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "R$ 1.500",
+        "x": 759,
+        "y": 383.0,
+        "w": 150,
+        "size": 17,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Provisões sujeitas a cotação e aprovação. Extensão de design ainda pendente.",
+        "x": 42,
+        "y": 430.0,
+        "w": 876,
+        "size": 13,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Fora do total: MacBook (remuneração de Yvens), impressão/envio de livros e taxas de pagamento.",
+        "x": 42,
+        "y": 461.0,
+        "w": 876,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      }
+    ],
+    "notes": [
+      "Fontes: Plano §8",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Cenários e ritmo do desembolso",
+    "source": "Plano §8: previsão mensal e cenários",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "12 / COMPARAÇÃO PARA DECISÃO",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Cenários e ritmo do desembolso",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Nos cenários, os demais custos permanecem constantes; varia a verba de anúncios.",
+        "x": 42,
+        "y": 104.0,
+        "w": 875,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "14",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 150,
+        "w": 278,
+        "h": 206,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Econômico",
+        "x": 61,
+        "y": 169.0,
+        "w": 245,
+        "size": 21,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Mídia anual",
+        "x": 61,
+        "y": 218.0,
+        "w": 240,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "R$ 3.600",
+        "x": 61,
+        "y": 242.0,
+        "w": 240,
+        "size": 24,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Operação anual: R$",
+        "x": 61,
+        "y": 306.0,
+        "w": 243,
+        "size": 16,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "25.050",
+        "x": 61,
+        "y": 326.48,
+        "w": 243,
+        "size": 16,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 341,
+        "y": 150,
+        "w": 278,
+        "h": 206,
+        "c": "E8E9E3"
+      },
+      {
+        "kind": "text",
+        "t": "Base",
+        "x": 360,
+        "y": 169.0,
+        "w": 245,
+        "size": 21,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Mídia anual",
+        "x": 360,
+        "y": 218.0,
+        "w": 240,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "R$ 8.600",
+        "x": 360,
+        "y": 242.0,
+        "w": 240,
+        "size": 24,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Operação anual: R$",
+        "x": 360,
+        "y": 306.0,
+        "w": 243,
+        "size": 16,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "30.050",
+        "x": 360,
+        "y": 326.48,
+        "w": 243,
+        "size": 16,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 640,
+        "y": 150,
+        "w": 278,
+        "h": 206,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Expansão",
+        "x": 659,
+        "y": 169.0,
+        "w": 245,
+        "size": 21,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Mídia anual",
+        "x": 659,
+        "y": 218.0,
+        "w": 240,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "R$ 18.000",
+        "x": 659,
+        "y": 242.0,
+        "w": 240,
+        "size": 24,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Operação anual: R$",
+        "x": 659,
+        "y": 306.0,
+        "w": 243,
+        "size": 16,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "39.450",
+        "x": 659,
+        "y": 326.48,
+        "w": 243,
+        "size": 16,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Média mensal no base: R$ 2.504,17",
+        "x": 42,
+        "y": 393.0,
+        "w": 876,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Picos previstos: dezembro R$ 4.625; junho e outubro R$ 4.875 cada.",
+        "x": 42,
+        "y": 416.04,
+        "w": 876,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Pagamento ao designer depende de acordo; o fluxo mensal é uma provisão.",
+        "x": 42,
+        "y": 466.0,
+        "w": 876,
+        "size": 13,
+        "font": "Sans",
+        "c": "60645F"
+      }
+    ],
+    "notes": [
+      "Fontes: Plano §8: previsão mensal e cenários",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "GoHighLevel como núcleo da operação",
+    "source": "Briefing §8; Plano §7",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "13 / TECNOLOGIA E AUTOMAÇÕES",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "GoHighLevel como núcleo da operação",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "CRM = organização dos contatos e da jornada de relacionamento.",
+        "x": 42,
+        "y": 104.0,
+        "w": 875,
+        "size": 14,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "15",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 147,
+        "w": 278,
+        "h": 263,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Organizar",
+        "x": 60,
+        "y": 164.0,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Inventário e backup dos",
+        "x": 60,
+        "y": 199.0,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "ativos.",
+        "x": 60,
+        "y": 223.32,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "",
+        "x": 60,
+        "y": 247.64,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Cadastros, interesses",
+        "x": 60,
+        "y": 271.96000000000004,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "declarados, inscrições e",
+        "x": 60,
+        "y": 296.28,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "matrículas.",
+        "x": 60,
+        "y": 320.6,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 341,
+        "y": 147,
+        "w": 278,
+        "h": 263,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Acompanhar",
+        "x": 359,
+        "y": 164.0,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Boas-vindas, lembretes",
+        "x": 359,
+        "y": 199.0,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "de live, eventos, aulas e",
+        "x": 359,
+        "y": 223.32,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "suporte.",
+        "x": 359,
+        "y": 247.64,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "",
+        "x": 359,
+        "y": 271.96000000000004,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Autorização de contato e",
+        "x": 359,
+        "y": 296.28,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "descadastro.",
+        "x": 359,
+        "y": 320.6,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 640,
+        "y": 147,
+        "w": 278,
+        "h": 263,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Medir e apoiar",
+        "x": 658,
+        "y": 164.0,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Painel de aquisição,",
+        "x": 658,
+        "y": 199.0,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "participação, retenção e",
+        "x": 658,
+        "y": 223.32,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "despesas.",
+        "x": 658,
+        "y": 247.64,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "",
+        "x": 658,
+        "y": 271.96000000000004,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Chatbot com base",
+        "x": 658,
+        "y": 296.28,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "aprovada e",
+        "x": 658,
+        "y": 320.6,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "encaminhamento",
+        "x": 658,
+        "y": 344.92,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "humano.",
+        "x": 658,
+        "y": 369.24,
+        "w": 242,
+        "size": 19,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 450,
+        "w": 876,
+        "h": 35,
+        "c": "E8E9E3"
+      },
+      {
+        "kind": "text",
+        "t": "Testar cada jornada antes de ativar. Questões ministeriais e pessoais seguem para humanos.",
+        "x": 55,
+        "y": 458.0,
+        "w": 850,
+        "size": 13,
+        "font": "Sans",
+        "c": "242625"
+      }
+    ],
+    "notes": [
+      "Fontes: Briefing §8; Plano §7",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Pessoas responsáveis por cada frente",
+    "source": "Briefing §8; Plano §6",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "14 / EQUIPE E SUPERVISÃO",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Pessoas responsáveis por cada frente",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "16",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 143,
+        "w": 428,
+        "h": 145,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Anderson Gandra",
+        "x": 60,
+        "y": 160.0,
+        "w": 392,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Metodologia, direção ministerial, conteúdo,",
+        "x": 60,
+        "y": 195.0,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "livros, gravações, lives, aulas e eventos.",
+        "x": 60,
+        "y": 218.04,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 490,
+        "y": 143,
+        "w": 428,
+        "h": 145,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Yvens Arruda",
+        "x": 508,
+        "y": 160.0,
+        "w": 392,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Estratégia, marketing, CRM, tecnologia,",
+        "x": 508,
+        "y": 195.0,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "campanhas, comunidade, suporte e",
+        "x": 508,
+        "y": 218.04,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "indicadores.",
+        "x": 508,
+        "y": 241.07999999999998,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 304,
+        "w": 428,
+        "h": 145,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Marco Antonio • humano",
+        "x": 60,
+        "y": 321.0,
+        "w": 392,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Identidade oficial, livros, página inicial e",
+        "x": 60,
+        "y": 356.0,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "materiais conforme proposta; extensão",
+        "x": 60,
+        "y": 379.04,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "após seis meses a aprovar.",
+        "x": 60,
+        "y": 402.08,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 490,
+        "y": 304,
+        "w": 428,
+        "h": 145,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Agentes de IA",
+        "x": 508,
+        "y": 321.0,
+        "w": 392,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Apoio à produção, calendário, análises,",
+        "x": 508,
+        "y": 356.0,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "fluxos e respostas operacionais sob",
+        "x": 508,
+        "y": 379.04,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "supervisão de Yvens.",
+        "x": 508,
+        "y": 402.08,
+        "w": 392,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Identidade oficial pendente. Marco Antonio é o designer humano; não é o agente Marco.",
+        "x": 42,
+        "y": 471.0,
+        "w": 876,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      }
+    ],
+    "notes": [
+      "Fontes: Briefing §8; Plano §6",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Rotina semanal e produção com IA",
+    "source": "Plano §6; Painel: lacuna de transcrição",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "15 / EXECUÇÃO COM REVISÃO HUMANA",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Rotina semanal e produção com IA",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "17",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 141,
+        "w": 164,
+        "h": 128,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "SEG",
+        "x": 55,
+        "y": 155.0,
+        "w": 140,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Indicadores,",
+        "x": 55,
+        "y": 190.0,
+        "w": 139,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "pautas e",
+        "x": 55,
+        "y": 210.48,
+        "w": 139,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "prioridades",
+        "x": 55,
+        "y": 230.96,
+        "w": 139,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 220,
+        "y": 141,
+        "w": 164,
+        "h": 128,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "TER",
+        "x": 233,
+        "y": 155.0,
+        "w": 140,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Criativos, textos",
+        "x": 233,
+        "y": 190.0,
+        "w": 139,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "e testes",
+        "x": 233,
+        "y": 210.48,
+        "w": 139,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 398,
+        "y": 141,
+        "w": 164,
+        "h": 128,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "QUA",
+        "x": 411,
+        "y": 155.0,
+        "w": 140,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Distribuição e",
+        "x": 411,
+        "y": 190.0,
+        "w": 139,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "preparo da live",
+        "x": 411,
+        "y": 210.48,
+        "w": 139,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 576,
+        "y": 141,
+        "w": 164,
+        "h": 128,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "QUI",
+        "x": 589,
+        "y": 155.0,
+        "w": 140,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Campanhas,",
+        "x": 589,
+        "y": 190.0,
+        "w": 139,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "atendimento e",
+        "x": 589,
+        "y": 210.48,
+        "w": 139,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "inscrições",
+        "x": 589,
+        "y": 230.96,
+        "w": 139,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 754,
+        "y": 141,
+        "w": 164,
+        "h": 128,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "SEX",
+        "x": 767,
+        "y": 155.0,
+        "w": 140,
+        "size": 15,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Resultados,",
+        "x": 767,
+        "y": 190.0,
+        "w": 139,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "programação e",
+        "x": 767,
+        "y": 210.48,
+        "w": 139,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "pendências",
+        "x": 767,
+        "y": 230.96,
+        "w": 139,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "DO ENCONTRO AO PRÓXIMO CALENDÁRIO",
+        "x": 42,
+        "y": 295.0,
+        "w": 876,
+        "size": 12,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 323,
+        "w": 278,
+        "h": 47,
+        "c": "E8E9E3"
+      },
+      {
+        "kind": "text",
+        "t": "1. Anderson grava",
+        "x": 54,
+        "y": 337.0,
+        "w": 257,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 341,
+        "y": 323,
+        "w": 278,
+        "h": 47,
+        "c": "E8E9E3"
+      },
+      {
+        "kind": "text",
+        "t": "2. IA transcreve",
+        "x": 353,
+        "y": 337.0,
+        "w": 257,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 640,
+        "y": 323,
+        "w": 278,
+        "h": 47,
+        "c": "E8E9E3"
+      },
+      {
+        "kind": "text",
+        "t": "3. Rascunhos e cortes",
+        "x": 652,
+        "y": 337.0,
+        "w": 257,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 384,
+        "w": 278,
+        "h": 47,
+        "c": "E8E9E3"
+      },
+      {
+        "kind": "text",
+        "t": "4. Revisão e aprovação",
+        "x": 54,
+        "y": 398.0,
+        "w": 257,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 341,
+        "y": 384,
+        "w": 278,
+        "h": 47,
+        "c": "E8E9E3"
+      },
+      {
+        "kind": "text",
+        "t": "5. Programar e medir",
+        "x": 353,
+        "y": 398.0,
+        "w": 257,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 640,
+        "y": 384,
+        "w": 278,
+        "h": 47,
+        "c": "E8E9E3"
+      },
+      {
+        "kind": "text",
+        "t": "6. Aprender e ajustar",
+        "x": 652,
+        "y": 398.0,
+        "w": 257,
+        "size": 16,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Live: dia a combinar com Anderson. Transcrição e cortes ainda sem responsável dedicado.",
+        "x": 42,
+        "y": 469.0,
+        "w": 876,
+        "size": 12,
+        "font": "Sans",
+        "c": "60645F"
+      }
+    ],
+    "notes": [
+      "Fontes: Plano §6; Painel: lacuna de transcrição",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  },
+  {
+    "title": "Aprovar a base para começar",
+    "source": "Briefing §10; Plano §§9–11; Painel: decisões pendentes",
+    "items": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "c": "F5F3EE"
+      },
+      {
+        "kind": "text",
+        "t": "16 / DECISÕES E PRÓXIMOS PASSOS",
+        "x": 42,
+        "y": 25.0,
+        "w": 875,
+        "size": 11,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "Aprovar a base para começar",
+        "x": 42,
+        "y": 57.0,
+        "w": 880,
+        "size": 31,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 498,
+        "w": 876,
+        "h": 1,
+        "c": "D8DAD4"
+      },
+      {
+        "kind": "text",
+        "t": "CONTRA-ATAQUE • Proposta para aprovação • Visual provisório",
+        "x": 42,
+        "y": 510.0,
+        "w": 800,
+        "size": 9,
+        "font": "Sans",
+        "c": "60645F"
+      },
+      {
+        "kind": "text",
+        "t": "18",
+        "x": 890,
+        "y": 509.0,
+        "w": 30,
+        "size": 10,
+        "font": "Bold",
+        "c": "60645F"
+      },
+      {
+        "kind": "rect",
+        "x": 42,
+        "y": 143,
+        "w": 278,
+        "h": 248,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Anderson",
+        "x": 60,
+        "y": 160.0,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Briefing e metodologia.",
+        "x": 60,
+        "y": 195.0,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Conteúdo e referências.",
+        "x": 60,
+        "y": 218.04,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Títulos, preços e bolsas.",
+        "x": 60,
+        "y": 241.07999999999998,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Currículo e continuidade",
+        "x": 60,
+        "y": 264.12,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "da imersão.",
+        "x": 60,
+        "y": 287.15999999999997,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Agenda de gravações e",
+        "x": 60,
+        "y": 310.2,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "lives.",
+        "x": 60,
+        "y": 333.24,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 341,
+        "y": 143,
+        "w": 278,
+        "h": 248,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Yvens e responsáveis",
+        "x": 359,
+        "y": 160.0,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Verba de dezembro.",
+        "x": 359,
+        "y": 195.0,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Calendário e indicadores.",
+        "x": 359,
+        "y": 218.04,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Acessos e inventário.",
+        "x": 359,
+        "y": 241.07999999999998,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Capacidade de suporte.",
+        "x": 359,
+        "y": 264.12,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Logística e fornecedores.",
+        "x": 359,
+        "y": 287.15999999999997,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "rect",
+        "x": 640,
+        "y": 143,
+        "w": 278,
+        "h": 248,
+        "c": "FFFFFF"
+      },
+      {
+        "kind": "text",
+        "t": "Marco Antonio",
+        "x": 658,
+        "y": 160.0,
+        "w": 242,
+        "size": 18,
+        "font": "Bold",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Identidade oficial.",
+        "x": 658,
+        "y": 195.0,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Materiais e direitos de",
+        "x": 658,
+        "y": 218.04,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "uso.",
+        "x": 658,
+        "y": 241.07999999999998,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Modelos iniciais.",
+        "x": 658,
+        "y": 264.12,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Escopo de seis meses e",
+        "x": 658,
+        "y": 287.15999999999997,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "possível extensão.",
+        "x": 658,
+        "y": 310.2,
+        "w": 242,
+        "size": 18,
+        "font": "Sans",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "Propósito do ciclo: servir pessoas por meio da verdade bíblica,",
+        "x": 42,
+        "y": 428.0,
+        "w": 876,
+        "size": 22,
+        "font": "Serif",
+        "c": "242625"
+      },
+      {
+        "kind": "text",
+        "t": "da renovação da mente e da vida em comunidade.",
+        "x": 42,
+        "y": 456.16,
+        "w": 876,
+        "size": 22,
+        "font": "Serif",
+        "c": "242625"
+      }
+    ],
+    "notes": [
+      "Fontes: Briefing §10; Plano §§9–11; Painel: decisões pendentes",
+      "Visual provisório: identidade oficial de Marco Antonio ainda pendente.",
+      "Metas, calendário e orçamento são propostas sujeitas à aprovação.",
+      "Documentos lidos integralmente: /var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Briefing geral v1.0 (nov-2026).md",
+      "/var/lib/openbot/Documents/Obsidian Vault/Anderson Gandra - Pessoal/Projeto Contra-Ataque/01 - Documentos base/Plano de ação anual dez-2026 a nov-2027.md",
+      "O segundo documento é idêntico ao Anexo B do briefing; não foi contado como plano adicional."
+    ]
+  }
+]
